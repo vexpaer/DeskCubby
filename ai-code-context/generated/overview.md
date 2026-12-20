@@ -1,6 +1,6 @@
 # DeskCubby CodeGraph Snapshot
 
-Source commit: `e473fce86799633d4369e36df509f4cea2c4ac56`
+Source commit: `32896b56e2645bb6bcc537d589a6491fb19506f7`
 
 CodeGraph version: `1.5.0`
 
