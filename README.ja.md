@@ -18,7 +18,7 @@ Android と Windows 向けのローカルファーストな日記・知識管理
 [![最新リリース](https://img.shields.io/github/v/release/vexpaer/DeskCubby?display_name=release&style=flat-square&label=%E6%9C%80%E6%96%B0%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9&color=4f46e5)](https://github.com/vexpaer/DeskCubby/releases/latest)
 [![ダウンロード数](https://img.shields.io/github/downloads/vexpaer/DeskCubby/total?style=flat-square&label=Downloads&color=4f46e5)](https://github.com/vexpaer/DeskCubby/releases)
 [![プラットフォーム](https://img.shields.io/badge/platform-Android%208%2B%20%7C%20Windows%2010%2F11-4f46e5?style=flat-square)](https://github.com/vexpaer/DeskCubby/releases/latest)
-[![ライセンス](https://img.shields.io/github/license/vexpaer/DeskCubby?style=flat-square&color=4f46e5)](LICENSE)
+[![ライセンス](https://img.shields.io/badge/License-MITNC--1.0-4f46e5?style=flat-square)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/vexpaer/DeskCubby?style=flat-square&color=4f46e5)](https://github.com/vexpaer/DeskCubby)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · **日本語**
@@ -65,4 +65,4 @@ DeskCubby は Android と Windows 向けの**ローカルファースト**な日
 
 ## ライセンス
 
-[MIT](LICENSE) © DeskCubby contributors
+[MITNC-1.0](LICENSE) © DeskCubby contributors
