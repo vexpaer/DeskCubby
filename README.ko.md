@@ -18,7 +18,7 @@ Android와 Windows를 위한 로컬 우선(Local-first) 일기·지식 관리 �
 [![최신 릴리스](https://img.shields.io/github/v/release/vexpaer/DeskCubby?display_name=release&style=flat-square&label=%EC%B5%9C%EC%8B%A0%20%EB%A6%B4%EB%A6%AC%EC%8A%A4&color=4f46e5)](https://github.com/vexpaer/DeskCubby/releases/latest)
 [![다운로드](https://img.shields.io/github/downloads/vexpaer/DeskCubby/total?style=flat-square&label=Downloads&color=4f46e5)](https://github.com/vexpaer/DeskCubby/releases)
 [![플랫폼](https://img.shields.io/badge/platform-Android%208%2B%20%7C%20Windows%2010%2F11-4f46e5?style=flat-square)](https://github.com/vexpaer/DeskCubby/releases/latest)
-[![라이선스](https://img.shields.io/github/license/vexpaer/DeskCubby?style=flat-square&color=4f46e5)](LICENSE)
+[![라이선스](https://img.shields.io/badge/License-MITNC--1.0-4f46e5?style=flat-square)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/vexpaer/DeskCubby?style=flat-square&color=4f46e5)](https://github.com/vexpaer/DeskCubby)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · **한국어** · [日本語](README.ja.md)
@@ -65,4 +65,4 @@ DeskCubby는 Android와 Windows용 **로컬 우선** 일기·개인 지식 베�
 
 ## 라이선스
 
-[MIT](LICENSE) © DeskCubby contributors
+[MITNC-1.0](LICENSE) © DeskCubby contributors
