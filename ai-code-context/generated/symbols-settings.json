@@ -16,7 +16,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762300753
+      "updatedAt": 1797762368350
     },
     "score": 104.18447121083416
   },
@@ -37,7 +37,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762299943
+      "updatedAt": 1797762367466
     },
     "score": 102.15873636038256
   },
@@ -59,7 +59,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301731
+      "updatedAt": 1797762369545
     },
     "score": 96.18034145973942
   },
@@ -81,7 +81,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301741
+      "updatedAt": 1797762369558
     },
     "score": 96.18034145973942
   },
@@ -103,7 +103,7 @@
       "isStatic": false,
       "isAbstract": false,
       "returnType": "Map",
-      "updatedAt": 1797762300405
+      "updatedAt": 1797762367972
     },
     "score": 96.1230653013302
   },
@@ -125,7 +125,7 @@
       "isStatic": false,
       "isAbstract": false,
       "returnType": "Map",
-      "updatedAt": 1797762301273
+      "updatedAt": 1797762368926
     },
     "score": 96.10891175497417
   },
@@ -146,7 +146,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301100
+      "updatedAt": 1797762368731
     },
     "score": 89.1372845838049
   },
@@ -167,7 +167,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762300346
+      "updatedAt": 1797762367902
     },
     "score": 89.1230653013302
   },
@@ -188,7 +188,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762300543
+      "updatedAt": 1797762368125
     },
     "score": 89.1230653013302
   },
@@ -209,7 +209,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762300550
+      "updatedAt": 1797762368133
     },
     "score": 89.1230653013302
   },
@@ -230,7 +230,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762300571
+      "updatedAt": 1797762368156
     },
     "score": 89.1230653013302
   },
@@ -251,7 +251,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762300577
+      "updatedAt": 1797762368162
     },
     "score": 89.1230653013302
   },
@@ -272,7 +272,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762300596
+      "updatedAt": 1797762368185
     },
     "score": 89.1230653013302
   },
@@ -293,7 +293,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762300687
+      "updatedAt": 1797762368282
     },
     "score": 89.1230653013302
   },
@@ -314,7 +314,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301014
+      "updatedAt": 1797762368648
     },
     "score": 89.1230653013302
   },
@@ -335,7 +335,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301019
+      "updatedAt": 1797762368652
     },
     "score": 89.1230653013302
   },
@@ -356,7 +356,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301045
+      "updatedAt": 1797762368675
     },
     "score": 89.1230653013302
   },
@@ -377,7 +377,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301066
+      "updatedAt": 1797762368696
     },
     "score": 89.1230653013302
   },
@@ -398,7 +398,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762299924
+      "updatedAt": 1797762367444
     },
     "score": 89.10891175497417
   },
@@ -419,7 +419,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301265
+      "updatedAt": 1797762368921
     },
     "score": 89.09482348993838
   },
@@ -441,7 +441,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301839
+      "updatedAt": 1797762369685
     },
     "score": 89.06684100551433
   },
@@ -462,7 +462,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301223
+      "updatedAt": 1797762368873
     },
     "score": 81.1230653013302
   },
@@ -484,7 +484,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301728
+      "updatedAt": 1797762369543
     },
     "score": 74.06684100551433
   },
@@ -506,7 +506,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301747
+      "updatedAt": 1797762369570
     },
     "score": 74.06684100551433
   },
@@ -529,7 +529,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301503
+      "updatedAt": 1797762369222
     },
     "score": 61.19482832010753
   },
@@ -551,7 +551,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301845
+      "updatedAt": 1797762369700
     },
     "score": 61.12091458797984
   },
@@ -574,7 +574,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301503
+      "updatedAt": 1797762369222
     },
     "score": 61.020932614657625
   },
@@ -596,7 +596,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301810
+      "updatedAt": 1797762369647
     },
     "score": 59.20938325510176
   },
@@ -617,7 +617,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762300880
+      "updatedAt": 1797762368500
     },
     "score": 58.170719723441685
   },
@@ -638,7 +638,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762300940
+      "updatedAt": 1797762368566
     },
     "score": 57.170719723441685
   },
@@ -659,7 +659,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301542
+      "updatedAt": 1797762369276
     },
     "score": 56.20938325510176
   },
@@ -680,7 +680,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762300878
+      "updatedAt": 1797762368498
     },
     "score": 56.170719723441685
   },
@@ -701,7 +701,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762300886
+      "updatedAt": 1797762368505
     },
     "score": 56.170719723441685
   },
@@ -722,7 +722,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762300888
+      "updatedAt": 1797762368508
     },
     "score": 56.170719723441685
   },
@@ -744,7 +744,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301503
+      "updatedAt": 1797762369222
     },
     "score": 56.10891175497417
   },
@@ -766,7 +766,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301845
+      "updatedAt": 1797762369700
     },
     "score": 56.07313555878739
   },
@@ -788,7 +788,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301845
+      "updatedAt": 1797762369700
     },
     "score": 56.025345756946855
   },
@@ -809,7 +809,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301846
+      "updatedAt": 1797762369705
     },
     "score": 54.19482832010753
   },
@@ -831,7 +831,7 @@
       "isStatic": false,
       "isAbstract": false,
       "returnType": "List",
-      "updatedAt": 1797762300885
+      "updatedAt": 1797762368504
     },
     "score": 54.170719723441685
   },
@@ -852,7 +852,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762300915
+      "updatedAt": 1797762368541
     },
     "score": 54.170719723441685
   },
@@ -873,7 +873,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301846
+      "updatedAt": 1797762369705
     },
     "score": 53.20938325510176
   },
@@ -894,7 +894,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762300752
+      "updatedAt": 1797762368350
     },
     "score": 53.170719723441685
   },
@@ -915,7 +915,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762300755
+      "updatedAt": 1797762368352
     },
     "score": 52.18447121083416
   },
@@ -936,7 +936,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762300885
+      "updatedAt": 1797762368504
     },
     "score": 52.170719723441685
   },
@@ -958,7 +958,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301503
+      "updatedAt": 1797762369222
     },
     "score": 52.080800055610105
   },
@@ -980,7 +980,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301848
+      "updatedAt": 1797762369699
     },
     "score": 52.05294589726637
   },
@@ -1002,7 +1002,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301376
+      "updatedAt": 1797762369056
     },
     "score": 51.15209980618111
   },
@@ -1023,7 +1023,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762300371
+      "updatedAt": 1797762367939
     },
     "score": 51.1372845838049
   },
@@ -1044,7 +1044,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301304
+      "updatedAt": 1797762368958
     },
     "score": 51.05294589726637
   },
@@ -1065,7 +1065,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301542
+      "updatedAt": 1797762369276
     },
     "score": 51.05294589726637
   },
@@ -1086,7 +1086,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301846
+      "updatedAt": 1797762369705
     },
     "score": 50.19482832010753
   },
@@ -1107,7 +1107,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762300878
+      "updatedAt": 1797762368498
     },
     "score": 50.170719723441685
   },
@@ -1129,7 +1129,7 @@
       "isStatic": false,
       "isAbstract": false,
       "returnType": "PageTutorialTarget",
-      "updatedAt": 1797762300942
+      "updatedAt": 1797762368568
     },
     "score": 50.170719723441685
   },
@@ -1150,7 +1150,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762299943
+      "updatedAt": 1797762367466
     },
     "score": 50.1372845838049
   },
@@ -1171,7 +1171,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762300878
+      "updatedAt": 1797762368498
     },
     "score": 49.170719723441685
   },
@@ -1192,7 +1192,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762300371
+      "updatedAt": 1797762367938
     },
     "score": 49.1372845838049
   },
@@ -1213,7 +1213,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762299943
+      "updatedAt": 1797762367466
     },
     "score": 46.1372845838049
   },
@@ -1234,7 +1234,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301503
+      "updatedAt": 1797762369222
     },
     "score": 46.07613853688086
   },
@@ -1255,7 +1255,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301846
+      "updatedAt": 1797762369705
     },
     "score": 45.09951097198676
   },
@@ -1277,7 +1277,7 @@
       "isAsync": false,
       "isStatic": false,
       "isAbstract": false,
-      "updatedAt": 1797762301846
+      "updatedAt": 1797762369705
     },
     "score": 45.07355341225195
   }
