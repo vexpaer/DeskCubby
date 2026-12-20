@@ -18,7 +18,7 @@ thoughts and records live in your own files — no account, no cloud required.
 [![Latest Release](https://img.shields.io/github/v/release/vexpaer/DeskCubby?display_name=release&style=flat-square&label=Latest%20Release&color=4f46e5)](https://github.com/vexpaer/DeskCubby/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/vexpaer/DeskCubby/total?style=flat-square&label=Downloads&color=4f46e5)](https://github.com/vexpaer/DeskCubby/releases)
 [![Platform](https://img.shields.io/badge/platform-Android%208%2B%20%7C%20Windows%2010%2F11-4f46e5?style=flat-square)](https://github.com/vexpaer/DeskCubby/releases/latest)
-[![License](https://img.shields.io/github/license/vexpaer/DeskCubby?style=flat-square&color=4f46e5)](LICENSE)
+[![License](https://img.shields.io/badge/License-MITNC--1.0-4f46e5?style=flat-square)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/vexpaer/DeskCubby?style=flat-square&color=4f46e5)](https://github.com/vexpaer/DeskCubby)
 
 **English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [日本語](README.ja.md)
@@ -74,4 +74,4 @@ DeskCubby is a **local-first** journal and personal knowledge base for Android a
 
 ## License
 
-[MIT](LICENSE) © DeskCubby contributors
+[MITNC-1.0](LICENSE) © DeskCubby contributors
