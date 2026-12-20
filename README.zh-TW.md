@@ -17,7 +17,7 @@
 [![最新版本](https://img.shields.io/github/v/release/vexpaer/DeskCubby?display_name=release&style=flat-square&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=4f46e5)](https://github.com/vexpaer/DeskCubby/releases/latest)
 [![下載量](https://img.shields.io/github/downloads/vexpaer/DeskCubby/total?style=flat-square&label=%E4%B8%8B%E8%BC%89%E9%87%8F&color=4f46e5)](https://github.com/vexpaer/DeskCubby/releases)
 [![平台](https://img.shields.io/badge/platform-Android%208%2B%20%7C%20Windows%2010%2F11-4f46e5?style=flat-square)](https://github.com/vexpaer/DeskCubby/releases/latest)
-[![授權條款](https://img.shields.io/github/license/vexpaer/DeskCubby?style=flat-square&color=4f46e5)](LICENSE)
+[![授權條款](https://img.shields.io/badge/License-MITNC--1.0-4f46e5?style=flat-square)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/vexpaer/DeskCubby?style=flat-square&color=4f46e5)](https://github.com/vexpaer/DeskCubby)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · **繁體中文** · [한국어](README.ko.md) · [日本語](README.ja.md)
@@ -64,4 +64,4 @@ DeskCubby 是一款**本地優先**的日記與個人知識庫應用，同時支
 
 ## 授權條款
 
-[MIT](LICENSE) © DeskCubby contributors
+[MITNC-1.0](LICENSE) © DeskCubby contributors
