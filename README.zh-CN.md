@@ -64,4 +64,4 @@ DeskCubby 是一款**本地优先**的日记与个人知识库应用，同时支
 
 ## 许可证
 
-[MIT](LICENSE) © DeskCubby contributors
+[MITNC-1.0](LICENSE) © DeskCubby contributors
